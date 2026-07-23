@@ -9,18 +9,18 @@ export default function Home1() {
 				<div className="container position-relative z-3">
 					<div className="row">
 						<div className="col-lg-6 col-md-12">
-							<span className="text-dark">👋 Hi there, I'm William</span>
-							<h1 className="ds-2 mb-3">Crafting Intuitive <span className="text-primary-1">Digital Experiences</span></h1>
-							<p className="text-300 mb-6">I assist individuals and brands in achieving their objectives by creating and developing user-focused digital products and interactive experiences.</p>
+							<span className="text-dark">👋 Hi there, I'm M.Ahmad</span>
+							<h1 className="ds-2 mb-3">Professional <span className="text-primary-1">Website Developer</span></h1>
+							<p className="text-300 mb-6">A professional web developer and best software developer building modern, responsive websites through expert website design, SEO marketing, and high-performance web development solutions to help businesses grow online.</p>
 							<Link href="/assets/resume.pdf" className="btn btn-gradient me-2" target="_blank">
 								Download CV
 								<i className="ri-download-line ms-2" />
 							</Link>
-							<Link href="/#contact" className="btn btn-outline-secondary d-inline-flex align-items-center">
+							<Link href="https://www.linkedin.com/in/muhammadahmad135/" className="btn btn-outline-secondary d-inline-flex align-items-center">
 								<span>Hire me</span>
 								<i className="ri-arrow-right-line ms-2" />
 							</Link>
-							<p className="text-400 mt-6 mb-3">+ 12 years with professional design software</p>
+							<p className="text-400 mt-6 mb-3">+ 5 years with professional experience with WordPress</p>
 							<div className="d-flex gap-3">
 								<div className="brand-logo icon-xl icon-shape rounded-3 bg-900">
 									<img src="/assets/imgs/hero/hero-1/brand-1.png" alt="brand" />
