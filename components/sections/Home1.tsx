@@ -12,7 +12,7 @@ export default function Home1() {
 							<span className="text-dark">👋 Hi there, I'm M.Ahmad</span>
 							<h1 className="ds-2 mb-3">Professional <span className="text-primary-1">Website Developer</span></h1>
 							<p className="text-300 mb-6">A professional web developer and best software developer building modern, responsive websites through expert website design, SEO marketing, and high-performance web development solutions to help businesses grow online.</p>
-							<Link href="/assets/Muhammad_Ahmad.pdf" className="btn btn-gradient me-2" target="_blank">
+							<Link href="/public/Muhammad_Ahmad.pdf" className="btn btn-gradient me-2" target="_blank">
 								Download CV
 								<i className="ri-download-line ms-2" />
 							</Link>
