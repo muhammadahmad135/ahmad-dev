@@ -27,8 +27,8 @@ const dmMono = DM_Mono({
 });
 
 export const metadata: Metadata = {
-    title: "Zelio - Personal Portfolio Template",
-    description: "Zelio - Personal Portfolio Template",
+    title: "Ahmad Dev | WordPress Developer | Designer",
+    description: "Custom WordPress Solutions & Creative Design",
 };
 
 export default function RootLayout({
